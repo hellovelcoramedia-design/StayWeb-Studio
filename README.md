@@ -7,7 +7,11 @@ A responsive, multi-page agency website for hotel, hostel, dormitory, villa and 
 - `services.html` — services and packages
 - `portfolio.html` — concept work and concept portfolio
 - `contact.html` — enquiry form
-- `demos/harbor-nest.html` — internal sample property concept
+- `demos/harbor-nest.html` — hotel concept demo
+- `demos/common-ground-hostel.html` — hostel concept demo
+- `demos/cityline-rooms.html` — budget hotel concept demo
+- `demos/rest-stop-dorms.html` — dormitory concept demo
+- `demos/villa-solara.html` — villa and holiday-home concept demo
 
 ## Run locally
 Open `index.html` in a browser, or serve this folder with any static web server.
