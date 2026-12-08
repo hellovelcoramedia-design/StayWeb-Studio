@@ -5,9 +5,11 @@
  const revealEls=document.querySelectorAll('.reveal');
  if('IntersectionObserver'in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});revealEls.forEach(el=>io.observe(el));}else revealEls.forEach(el=>el.classList.add('visible'));
  document.querySelectorAll('[data-sales-deck]').forEach(a=>{if(cfg.salesDeckUrl)a.href=cfg.salesDeckUrl;});
- const params=new URLSearchParams(location.search),packageChoice=params.get('package');
+ const params=new URLSearchParams(location.search),packageChoice=params.get('package'),propertyChoice=params.get('property');
  const packageField=document.querySelector('select[name="package"]');
  if(packageField&&packageChoice){const option=[...packageField.options].find(o=>o.text.toLowerCase().includes(packageChoice.toLowerCase()));if(option)packageField.value=option.value;}
+ const propertyField=document.querySelector('select[name="property_type"]');
+ if(propertyField&&propertyChoice){const option=[...propertyField.options].find(o=>o.text.toLowerCase().includes(propertyChoice.toLowerCase()));if(option)propertyField.value=option.value;}
  document.querySelectorAll('form[data-enquiry-form]').forEach(form=>form.addEventListener('submit',e=>{
   e.preventDefault();if(!form.reportValidity())return;
   const checkin=form.querySelector('[name="check_in"]'),checkout=form.querySelector('[name="check_out"]');
