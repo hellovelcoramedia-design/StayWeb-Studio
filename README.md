@@ -13,12 +13,19 @@ A responsive, multi-page agency website for hotel, hostel and dormitory website 
 Open `index.html` in a browser, or serve this folder with any static web server.
 
 ## Configure before launch
-Edit `assets/js/config.js` and add the agency WhatsApp number and contact email. The enquiry forms work in preview mode without a backend; once contact details are configured they open WhatsApp with a prefilled message. No bookings are stored or confirmed by this static demo.
+Edit `assets/js/config.js` and add your real WhatsApp number (digits only, with country code) and/or business email. Enquiry forms prepare a message and open WhatsApp or the email app once configured. Without those details, the form displays a copyable preview. This static demo does not store enquiries, manage inventory, accept payments or confirm reservations.
 
 ## Deploy with GitHub Pages
-In GitHub, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save. The site will be published at the GitHub Pages URL shown there.
+A GitHub Actions workflow is included at `.github/workflows/deploy.yml`. In GitHub, open **Settings → Pages**, set the build and deployment source to **GitHub Actions**, then save. Pushes to `main` will trigger deployment. GitHub will show the published URL in the Pages settings and Actions deployment.
 
 ## Canva sales deck
-Add or update the editable Canva sales-presentation URL in `assets/js/config.js` if it changes.
+The footer links to the editable StayWeb Studio Canva sales presentation. Update `salesDeckUrl` in `assets/js/config.js` if the presentation URL changes.
+
+## Before launch
+- Replace sample property names, images, room rates and locations with client-approved details.
+- Add your actual WhatsApp number and email in `assets/js/config.js`.
+- Test all forms after configuring the contact destination.
+- Add the real domain, privacy notice and any applicable business details.
+- Check that the client owns or has permission to use all supplied photos, logos and text.
 
 All portfolio entries and property prices are illustrative concepts, not real clients or live inventory. OYO affiliation or endorsement is not implied.
