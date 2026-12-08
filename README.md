@@ -1,13 +1,13 @@
 # StayWeb Studio
 
-A responsive, multi-page agency website for hotel, hostel and dormitory website services.
+A responsive, multi-page agency website for hotel, hostel, dormitory, villa and holiday-home website services.
 
 ## Pages
 - `index.html` — agency homepage
 - `services.html` — services and packages
-- `portfolio.html` — concept work and live demo link
+- `portfolio.html` — concept work and concept portfolio
 - `contact.html` — enquiry form
-- `demos/harbor-nest.html` — interactive sample property website
+- `demos/harbor-nest.html` — internal sample property concept
 
 ## Run locally
 Open `index.html` in a browser, or serve this folder with any static web server.
